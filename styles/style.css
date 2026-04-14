@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+}
+
+.highlight {
+  text-align: center;
+  padding: 30px 40px;
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+  line-height: 2;
+}
+
+.highlight h1 {
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.highlight p {
+  color: #8b949e;
+  font-size: 16px;
+}
+
+nav {
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+  position: sticky;
+  top: 0;
+}
+
+header {
+  display: inline;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 10px 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #c9d1d9;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #58a6ff;
+}
+
+main {
+  display: flex; 
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+.content {
+  flex: 3;
+}
+
+aside {
+  flex: 1;
+}
+
+article {
+  background-color: #161b22;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #30363d;
+}
+
+article h2, article h3, article h4 {
+  color: #58a6ff;
+  margin-bottom: 10px;
+}
+
+#techstack {
+  text-align: center;
+}
+
+.techstackimg {
+  width: 60px;
+  margin: 5px;
+}
+
+.profile img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+figcaption{
+    color: #c9d1d9;
+    text-align: center;
+    font-weight: 500;
+}
+
+.profile h3 {
+  text-align: center;
+  margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  margin-top: 10px;
+}
+
+table th {
+  text-align: left;
+  padding: 5px;
+  color: #c9d1d9;
+}
+
+table td {
+  color: #58a6ff;
+}
+
+table a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+table a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #161b22;
+  color: #58a6ff;
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid #30363d;
+}
+
+@media screen and (max-width: 1200px) {
+  main {
+    flex-flow: column nowrap;
+  }
+ 
+  main aside {
+    align-self: center;
+  }
+}
+ 
+@media screen and (max-width: 768px) {
+  nav ul {
+    justify-content: center;
+  }
+ 
+  main aside {
+    align-self: stretch;
+  }
+}
